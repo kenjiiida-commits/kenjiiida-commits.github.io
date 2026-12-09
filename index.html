@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>窓シリーズ ｜ 飯田顕治のホームページ</title>
+<meta name="description" content="WindowsからUbuntuに来た人が便利に使える、日本語のUbuntu用ソフト「窓シリーズ」の紹介ページです。">
+<style>
+  :root {
+    --bg: #f6f3ec;
+    --paper: #fffdf8;
+    --ink: #2b2a27;
+    --sub: #6b665c;
+    --accent: #e95420; /* Ubuntuオレンジ */
+    --accent2: #77216f; /* Ubuntuオーベルジーヌ */
+    --line: #e2dccf;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.8;
+  }
+  a { color: var(--accent2); }
+  header {
+    background: linear-gradient(135deg, var(--accent2), var(--accent));
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 2rem; letter-spacing: .05em; }
+  header p { margin: 8px 0 0; opacity: .92; }
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: flex; justify-content: center; flex-wrap: wrap;
+  }
+  nav a {
+    padding: 12px 14px; text-decoration: none; color: var(--ink);
+    font-weight: bold; font-size: .95rem;
+  }
+  nav a:hover { color: var(--accent); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px 60px; }
+  section { padding-top: 40px; }
+  h2 {
+    font-size: 1.4rem; margin: 0 0 16px;
+    padding-left: 12px; border-left: 6px solid var(--accent);
+  }
+  .lead { color: var(--sub); margin-top: -4px; }
+  .grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+  /* 「窓」に見えるカード */
+  .mado {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .mado .bar {
+    background: #3c3b37; color: #fff;
+    padding: 6px 10px; font-size: .8rem;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .mado .bar i { width: 10px; height: 10px; border-radius: 50%; background: #888; display: inline-block; }
+  .mado .bar i:first-child { background: var(--accent); }
+  .mado .body { padding: 12px 14px 14px; flex: 1; display: flex; flex-direction: column; }
+  .mado h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  .mado p { margin: 0 0 10px; font-size: .92rem; flex: 1; }
+  .mado a.btn {
+    align-self: flex-start;
+    background: var(--accent); color: #fff; text-decoration: none;
+    padding: 4px 12px; border-radius: 6px; font-size: .85rem;
+  }
+  .cat { margin: 26px 0 10px; font-size: 1.05rem; color: var(--accent2); }
+  .box {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px 18px;
+  }
+  .timeline { list-style: none; margin: 0; padding: 0; }
+  .timeline li { padding: 6px 0 6px 18px; border-left: 3px solid var(--accent); margin-left: 6px; }
+  .post { margin-bottom: 14px; }
+  .post time { color: var(--sub); font-size: .85rem; }
+  .post h3 { margin: 2px 0 6px; font-size: 1.1rem; }
+  footer { text-align: center; color: var(--sub); font-size: .85rem; padding: 24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>窓シリーズ</h1>
+  <p>Windowsから来た人が、Ubuntuで便利に使えるソフトを作っています</p>
+</header>
+
+<nav>
+  <a href="#soft">窓シリーズ</a>
+  <a href="#youtube">YouTube</a>
+  <a href="#about">自己紹介</a>
+  <a href="#blog">開発記録</a>
+</nav>
+
+<main>
+
+<section id="soft">
+  <h2>窓シリーズ</h2>
+  <p class="lead">どれもUbuntu用の無料ソフトです。DEBファイルをダウンロードして、ダブルクリックで入れられます。</p>
+
+  <div class="cat">はじめてのUbuntu</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>MitsukeMado</div><div class="body">
+      <h3>みつけ窓</h3><p>「やりたいこと」からソフトを見つけて、ボタン1つで入れられます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/MitsukeMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>IreMado</div><div class="body">
+      <h3>いれ窓</h3><p>DEBファイルをダブルクリックでかんたんにインストールできます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/IreMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>UtsushiMado</div><div class="body">
+      <h3>うつし窓</h3><p>WindowsからUbuntuへ、ファイルやブックマークを引っ越し。代わりのソフトも案内します。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/UtsushiMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>MojiMado</div><div class="body">
+      <h3>もじ窓</h3><p>日本語入力（Mozc・半角/全角キー）の設定を案内します。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/MojiMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>UchiMado</div><div class="body">
+      <h3>うち窓</h3><p>楽しく上達できるタイピング練習ソフトです。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/UchiMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>TsunagiMado</div><div class="body">
+      <h3>つなぎ窓</h3><p>Wi-Fiチップを調べて、合うドライバーを案内・インストールします。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/TsunagiMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>YomigaeriMado</div><div class="body">
+      <h3>よみがえり窓</h3><p>Ubuntuを入れ直したあと、アプリをまとめて入れ直せます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/YomigaeriMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>TazuneMado</div><div class="body">
+      <h3>たずね窓</h3><p>Ubuntuの困りごとを日本語でローカルAIに相談し、コマンドをボタンで実行できます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/TazuneMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KumiMado</div><div class="body">
+      <h3>くみ窓</h3><p>パソコンの部品の情報を表示します。健康診断やスペックカードも作れます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KumiMado">ダウンロード</a></div></div>
+  </div>
+
+  <div class="cat">ファイル・道具</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>Kiwami</div><div class="body">
+      <h3>極み窓</h3><p>Windowsの「極窓」と同じように、ファイルの判別や操作ができます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/Kiwami">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>UltraCopy</div><div class="body">
+      <h3>UltraCopy for Ubuntu</h3><p>見やすい画面でファイルをコピーできるソフトです。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/UltraCopy">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>Nagamemado</div><div class="body">
+      <h3>ながめ窓</h3><p>写真を一覧で見て、大きく表示できます。撮った場所を地図で見ることも。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/Nagamemado">ダウンロード</a></div></div>
+  </div>
+
+  <div class="cat">動画・音楽・絵</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KirihariMado</div><div class="body">
+      <h3>きりはり窓</h3><p>YouTube向けの動画編集ソフト。カット・テロップ・VOICEVOXの声・BGMに対応。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KirihariMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KazariMado</div><div class="body">
+      <h3>かざり窓</h3><p>YouTubeのサムネイルを作るソフトです。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KazariMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>TsumugiMado</div><div class="body">
+      <h3>つむぎ窓</h3><p>写真やイラストから、ナレーション付きのスライドショー動画を作れます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/TsumugiMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KanadeMado</div><div class="body">
+      <h3>かなで窓</h3><p>動画のBGMを自分で作るための作曲ソフトです。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KanadeMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>EgakiMado</div><div class="body">
+      <h3>えがき窓</h3><p>パソコンの中だけで絵を生成するソフト。日本語で指示できます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/EgakiMado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>PYAMP</div><div class="body">
+      <h3>PYAMP</h3><p>Winampに似た使い心地の音楽プレイヤー。CDの取り込みもできます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/PYAMP">ダウンロード</a></div></div>
+  </div>
+
+  <div class="cat">宇宙・地図・あそび</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>Soramado</div><div class="body">
+      <h3>そらみ窓</h3><p>Mitakaのように宇宙を旅できるシミュレーターです。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/Soramado">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>TOPOMIRU</div><div class="body">
+      <h3>TOPOMIRU</h3><p>国土地理院の標高データで、山や地形を立体的に見られる地図ソフトです。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/topomiru">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>ArcadeTana</div><div class="body">
+      <h3>アーケード棚</h3><p>MAMEを日本語で使いやすくするランチャーです。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/ArcadeTana">ダウンロード</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>mandelbrot-drift</div><div class="body">
+      <h3>マンデルブロ・ドリフト</h3><p>数学の不思議な模様を、なめらかに描き続けます。スマホやブラウザでも動きます。</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/mandelbrot-drift">ダウンロード</a></div></div>
+  </div>
+</section>
+
+<section id="youtube">
+  <h2>YouTube</h2>
+  <div class="box">
+    <p>チャンネル「いいだけんじ」で、窓シリーズの紹介動画を公開しています。ずんだもんたちが掛け合いで使い方を説明します。動画は窓シリーズ（きりはり窓・かざり窓）で作っています。</p>
+    <p><a class="btn" style="background:#c4302b;color:#fff;text-decoration:none;padding:6px 14px;border-radius:6px;" href="https://www.youtube.com/@いいだけんじ">チャンネルを見る</a></p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>自己紹介</h2>
+  <div class="box">
+    <p>飯田顕治です。プログラミング初心者ですが、Claudeに相談しながら「窓シリーズ」を作っています。Ubuntuを広めたい、Windowsから来た人にも便利に使ってほしい、という気持ちで作っています。自分が使って楽しいものだけを作り、ひとつひとつ育てていくのが方針です。</p>
+    <p>コンピューターの昔話（UNIX・BSD・Linuxの歴史）が大好きです。</p>
+    <p><strong>わたしのLinux歴</strong></p>
+    <ul class="timeline">
+      <li>Vine Linux からスタート</li>
+      <li>産総研配布の KNOPPIX</li>
+      <li>CentOS、Scientific Linux</li>
+      <li>Linux Mint、Kubuntu、KDE neon</li>
+      <li>そして Ubuntu へ</li>
+    </ul>
+    <p>知識の多くは本屋で読んだLinux雑誌から得ました。</p>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>開発記録</h2>
+  <article class="post box">
+    <time datetime="2026-12-10">2026年12月10日</time>
+    <h3>ホームページを作りました</h3>
+    <p>窓シリーズをまとめて紹介する場所として、このホームページを作りました。GitHub Pagesを使い、作成と更新はClaudeに手伝ってもらっています。これから新しい版を出したときや、動画を公開したときに、ここでお知らせしていきます。</p>
+  </article>
+</section>
+
+</main>
+
+<footer>
+  © 2026 飯田顕治 ・ <a href="https://github.com/kenjiiida-commits">GitHub</a>
+</footer>
+
+</body>
+</html>
