@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mado Series | Kenji Iida</title>
+<meta name="description" content="Free Ubuntu apps for people who come from Windows. Made in Japan by Kenji Iida.">
+<style>
+  :root {
+    --bg: #f6f3ec;
+    --paper: #fffdf8;
+    --ink: #2b2a27;
+    --sub: #6b665c;
+    --accent: #e95420; /* Ubuntuオレンジ */
+    --accent2: #77216f; /* Ubuntuオーベルジーヌ */
+    --line: #e2dccf;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Ubuntu", "Noto Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+  }
+  a { color: var(--accent2); }
+  header {
+    background: linear-gradient(135deg, var(--accent2), var(--accent));
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 2rem; letter-spacing: .05em; }
+  header p { margin: 8px 0 0; opacity: .92; }
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: flex; justify-content: center; flex-wrap: wrap;
+  }
+  nav a {
+    padding: 12px 14px; text-decoration: none; color: var(--ink);
+    font-weight: bold; font-size: .95rem;
+  }
+  nav a:hover { color: var(--accent); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px 60px; }
+  section { padding-top: 40px; scroll-margin-top: 50px; }
+  h2 {
+    font-size: 1.4rem; margin: 0 0 16px;
+    padding-left: 12px; border-left: 6px solid var(--accent);
+  }
+  .lead { color: var(--sub); margin-top: -4px; }
+  .grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+  /* 「窓」に見えるカード */
+  .mado {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .mado .bar {
+    background: #3c3b37; color: #fff;
+    padding: 6px 10px; font-size: .8rem;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .mado .bar i { width: 10px; height: 10px; border-radius: 50%; background: #888; display: inline-block; }
+  .mado .bar i:first-child { background: var(--accent); }
+  .mado .body { padding: 12px 14px 14px; flex: 1; display: flex; flex-direction: column; }
+  .mado h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  .mado p { margin: 0 0 10px; font-size: .92rem; flex: 1; }
+  .mado a.btn {
+    align-self: flex-start;
+    background: var(--accent); color: #fff; text-decoration: none;
+    padding: 4px 12px; border-radius: 6px; font-size: .85rem;
+  }
+  .cat { margin: 26px 0 10px; font-size: 1.05rem; color: var(--accent2); }
+  .box {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px 18px;
+  }
+  .timeline { list-style: none; margin: 0; padding: 0; }
+  .timeline li { padding: 6px 0 6px 18px; border-left: 3px solid var(--accent); margin-left: 6px; }
+  .post { margin-bottom: 14px; }
+  .post time { color: var(--sub); font-size: .85rem; }
+  .post h3 { margin: 2px 0 6px; font-size: 1.1rem; }
+  .videos {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .videos iframe {
+    width: 100%; aspect-ratio: 16 / 9; border: 0;
+    border-radius: 10px; background: #000;
+  }
+  footer { text-align: center; color: var(--sub); font-size: .85rem; padding: 24px; }
+  .ja { font-size: .8rem; color: var(--sub); font-weight: normal; }
+  .lang { position: absolute; top: 12px; right: 16px; color: #fff; font-size: .9rem; }
+  header { position: relative; }
+</style>
+
+</head>
+<body>
+
+<header>
+  <a class="lang" href="../">日本語</a>
+  <h1>Mado Series</h1>
+  <p>Free Ubuntu apps for people who come from Windows</p>
+</header>
+
+<nav>
+  <a href="#about">About me</a>
+  <a href="#soft">Apps</a>
+  <a href="#links">Links</a>
+</nav>
+
+<main>
+
+<section id="about">
+  <h2>Hello!</h2>
+  <div class="box">
+    <p>I am <strong>Kenji Iida</strong> (飯田 顕治) from Japan.</p>
+    <p>I have used Linux since about 1999. I started with Vine Linux, tried many others, and now I use Ubuntu.</p>
+    <p>I make the <strong>Mado Series</strong>. These are small apps that help people from Windows use Ubuntu easily. They work well in Japanese.</p>
+    <p><strong>&ldquo;Mado&rdquo; (窓) means &ldquo;window&rdquo; in Japanese.</strong> Windows users come to Ubuntu through these &ldquo;windows&rdquo;.</p>
+    <p>All apps are free software under the <strong>MIT License</strong>. You can read the code, change it, and share it.</p>
+  </div>
+</section>
+
+<section id="soft">
+  <h2>Apps</h2>
+  <p class="lead">All apps are for Ubuntu. Download the .deb file and double-click to install.</p>
+
+  <div class="cat">Getting started with Ubuntu</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>MitsukeMado</div><div class="body">
+      <h3>MitsukeMado <span class="ja">みつけ窓</span></h3><p>Find apps by what you want to do, and install them with one button.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/MitsukeMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>IreMado</div><div class="body">
+      <h3>IreMado <span class="ja">いれ窓</span></h3><p>Install .deb files easily with a double-click.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/IreMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>UtsushiMado</div><div class="body">
+      <h3>UtsushiMado <span class="ja">うつし窓</span></h3><p>Move your files and bookmarks from Windows to Ubuntu. It also shows apps to use instead.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/UtsushiMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>MojiMado</div><div class="body">
+      <h3>MojiMado <span class="ja">もじ窓</span></h3><p>Helps you set up Japanese input (Mozc).</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/MojiMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>UchiMado</div><div class="body">
+      <h3>UchiMado <span class="ja">うち窓</span></h3><p>A fun typing practice app.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/UchiMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>TsunagiMado</div><div class="body">
+      <h3>TsunagiMado <span class="ja">つなぎ窓</span></h3><p>Checks your Wi-Fi chip and helps you install the right driver.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/TsunagiMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>YomigaeriMado</div><div class="body">
+      <h3>YomigaeriMado <span class="ja">よみがえり窓</span></h3><p>After you reinstall Ubuntu, install all your apps again at once.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/YomigaeriMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>TazuneMado</div><div class="body">
+      <h3>TazuneMado <span class="ja">たずね窓</span></h3><p>Ask a local AI about Ubuntu problems, and run the answer with a button.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/TazuneMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KumiMado</div><div class="body">
+      <h3>KumiMado <span class="ja">くみ窓</span></h3><p>Shows information about your PC parts, like CPU-Z.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KumiMado">Download</a></div></div>
+  </div>
+
+  <div class="cat">Files and tools</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>Kiwami</div><div class="body">
+      <h3>Kiwami <span class="ja">極み窓</span></h3><p>Check and handle files, like the Windows app "Gokumado".</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/Kiwami">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>UltraCopy</div><div class="body">
+      <h3>UltraCopy for Ubuntu</h3><p>Copy files with a clear, easy screen.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/UltraCopy">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>Nagamemado</div><div class="body">
+      <h3>NagameMado <span class="ja">ながめ窓</span></h3><p>A photo viewer. You can also see on a map where a photo was taken.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/Nagamemado">Download</a></div></div>
+  </div>
+
+  <div class="cat">Video, music and pictures</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KirihariMado</div><div class="body">
+      <h3>KirihariMado <span class="ja">きりはり窓</span></h3><p>A video editor for YouTube: cuts, captions, VOICEVOX voices and music.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KirihariMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KazariMado</div><div class="body">
+      <h3>KazariMado <span class="ja">かざり窓</span></h3><p>Make YouTube thumbnails.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KazariMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>TsumugiMado</div><div class="body">
+      <h3>TsumugiMado <span class="ja">つむぎ窓</span></h3><p>Make slideshow videos from photos and pictures, with narration.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/TsumugiMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>KanadeMado</div><div class="body">
+      <h3>KanadeMado <span class="ja">かなで窓</span></h3><p>Make your own background music for videos.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/KanadeMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>EgakiMado</div><div class="body">
+      <h3>EgakiMado <span class="ja">えがき窓</span></h3><p>Make pictures with AI on your own PC. You can write in Japanese.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/EgakiMado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>PYAMP</div><div class="body">
+      <h3>PYAMP</h3><p>A music player that feels like Winamp. It can also rip CDs.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/PYAMP">Download</a></div></div>
+  </div>
+
+  <div class="cat">Space, maps and fun</div>
+  <div class="grid">
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>Soramado</div><div class="body">
+      <h3>SoramiMado <span class="ja">そらみ窓</span></h3><p>Travel through space, like Mitaka.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/Soramado">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>topomiru</div><div class="body">
+      <h3>TOPOMIRU</h3><p>See mountains and land in 3D with data from Japan's map agency (GSI).</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/topomiru">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>ArcadeTana</div><div class="body">
+      <h3>ArcadeTana <span class="ja">アーケード棚</span></h3><p>An easy launcher for MAME.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/ArcadeTana">Download</a></div></div>
+    <div class="mado"><div class="bar"><i></i><i></i><i></i>mandelbrot-drift</div><div class="body">
+      <h3>Mandelbrot Drift</h3><p>Keeps drawing beautiful math patterns. Works on phones and in a browser too.</p>
+      <a class="btn" href="https://github.com/kenjiiida-commits/mandelbrot-drift">Download</a></div></div>
+  </div>
+</section>
+
+<section id="links">
+  <h2>Links</h2>
+  <div class="box">
+    <p><strong>GitHub</strong> &mdash; all my apps and code<br>
+      <a href="https://github.com/kenjiiida-commits">github.com/kenjiiida-commits</a></p>
+    <p><strong>YouTube</strong> &mdash; my channel &ldquo;いいだけんじ&rdquo;. The videos are in Japanese, but you can see how the apps work.<br>
+      <a href="https://www.youtube.com/@いいだけんじ">youtube.com/@いいだけんじ</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  &copy; 2026 Kenji Iida ・ <a href="../">日本語のページ</a>
+</footer>
+
+</body>
+</html>
