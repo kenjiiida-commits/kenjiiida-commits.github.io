@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私のLinux年表 ｜ 飯田顕治のホームページ</title>
+<meta name="description" content="1999年のVine Linuxから今のUbuntuまで。Pentium IIの自作PC、CD-Rドライブ「御所車」、Windows 98で粘った日々など、飯田顕治のLinux歴を年表にまとめました。">
+<style>
+  :root {
+    --bg: #f6f3ec;
+    --paper: #fffdf8;
+    --ink: #2b2a27;
+    --sub: #6b665c;
+    --accent: #e95420; /* Ubuntuオレンジ */
+    --accent2: #77216f; /* Ubuntuオーベルジーヌ */
+    --line: #e2dccf;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.8;
+  }
+  a { color: var(--accent2); }
+  header {
+    background: linear-gradient(135deg, var(--accent2), var(--accent));
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 2rem; letter-spacing: .05em; }
+  header p { margin: 8px 0 0; opacity: .92; }
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: flex; justify-content: center; flex-wrap: wrap;
+  }
+  nav a {
+    padding: 12px 14px; text-decoration: none; color: var(--ink);
+    font-weight: bold; font-size: .95rem;
+  }
+  nav a:hover { color: var(--accent); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px 60px; }
+  section { padding-top: 40px; }
+  h2 {
+    font-size: 1.4rem; margin: 0 0 16px;
+    padding-left: 12px; border-left: 6px solid var(--accent);
+  }
+  .lead { color: var(--sub); margin-top: -4px; }
+  .grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+  /* 「窓」に見えるカード */
+  .mado {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .mado .bar {
+    background: #3c3b37; color: #fff;
+    padding: 6px 10px; font-size: .8rem;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .mado .bar i { width: 10px; height: 10px; border-radius: 50%; background: #888; display: inline-block; }
+  .mado .bar i:first-child { background: var(--accent); }
+  .mado .body { padding: 12px 14px 14px; flex: 1; display: flex; flex-direction: column; }
+  .mado h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  .mado p { margin: 0 0 10px; font-size: .92rem; flex: 1; }
+  .mado a.btn {
+    align-self: flex-start;
+    background: var(--accent); color: #fff; text-decoration: none;
+    padding: 4px 12px; border-radius: 6px; font-size: .85rem;
+  }
+  .cat { margin: 26px 0 10px; font-size: 1.05rem; color: var(--accent2); }
+  .box {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px 18px;
+  }
+  .timeline { list-style: none; margin: 0; padding: 0; }
+  .timeline li { padding: 6px 0 6px 18px; border-left: 3px solid var(--accent); margin-left: 6px; }
+  .post { margin-bottom: 14px; }
+  .post time { color: var(--sub); font-size: .85rem; }
+  .post h3 { margin: 2px 0 6px; font-size: 1.1rem; }
+  .videos {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .videos iframe {
+    width: 100%; aspect-ratio: 16 / 9; border: 0;
+    border-radius: 10px; background: #000;
+  }
+  footer { text-align: center; color: var(--sub); font-size: .85rem; padding: 24px; }
+  /* 年表ページ用 */
+  .nenpyo { list-style: none; margin: 0; padding: 0; }
+  .nenpyo li {
+    position: relative;
+    padding: 4px 0 18px 24px;
+    border-left: 3px solid var(--accent);
+    margin-left: 8px;
+  }
+  .nenpyo li::before {
+    content: ""; position: absolute; left: -9px; top: 10px;
+    width: 15px; height: 15px; border-radius: 50%;
+    background: var(--paper); border: 3px solid var(--accent);
+  }
+  .nenpyo li.yotei { border-left-style: dashed; }
+  .nenpyo .nen { font-weight: bold; color: var(--accent2); }
+  .nenpyo h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .nenpyo p { margin: 0; font-size: .95rem; }
+  .yo {
+    display: inline-block; margin-top: 4px; font-size: .8rem; color: var(--sub);
+    background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px;
+  }
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>私のLinux年表</h1>
+  <p>Vine Linux から Ubuntu まで、四半世紀の寄り道</p>
+</header>
+
+<nav>
+  <a href="./">トップへ戻る</a>
+  <a href="./#soft">窓シリーズ</a>
+  <a href="./#youtube">YouTube</a>
+  <a href="./#about">自己紹介</a>
+</nav>
+
+<main>
+<section>
+  <p class="lead">はじめての自作PCから、今の窓シリーズづくりまで。年はだいたいのところもあります。</p>
+  <div class="box">
+    <ul class="nenpyo">
+      <li>
+        <span class="nen">1999年ごろ</span>
+        <h3>はじめての自作PC</h3>
+        <p>CPUはPentium II 350MHz、OSはWindows 98。ケースはノーブランドのシルバーで、丸い窓がHAL 9000のようで気に入って買いました。このケースは今も現役です。箱に入っていたPentium IIのシールはケースに貼らずに、今も持っています。</p>
+      </li>
+      <li>
+        <span class="nen">1999年秋</span>
+        <h3>CD-Rドライブ「御所車」</h3>
+        <p>京都御苑の駐車場でのアルバイト代をほぼつぎ込んで、8倍速のCD-Rドライブを買いました。愛称は「御所車」です。<!-- 名前の由来をひとこと足すと楽しいです --></p>
+      </li>
+      <li>
+        <span class="nen">1999年ごろ</span>
+        <h3>Vine Linuxではじめての Linux</h3>
+        <p>最初のLinuxはVine Linuxでした。知識はほとんど本屋で読むLinux雑誌から。同じころ、家のパソコンでSETI@homeに参加して、宇宙人探しを手伝っていました。</p>
+      </li>
+      <li>
+        <span class="nen">2000年前後</span>
+        <h3>再インストールのたびにディストロ探し</h3>
+        <p>Windows 98の調子が悪くなるたびに再インストール。そのついでに、雑誌の付録CDに入っていたいろいろなディストロを入れて、どれに将来性があるかを確かめていました。</p>
+      </li>
+      <li>
+        <span class="nen">2001年</span>
+        <h3>Windows XPには乗りかえない</h3>
+        <p>世の中がWindows XPに移っていくなか、それに逆らってLinuxを選びました。XPとVistaは結局買っていません。</p>
+        <span class="yo">世の中：Windows XP 登場</span>
+      </li>
+      <li>
+        <span class="nen">2000年代</span>
+        <h3>産総研の KNOPPIX</h3>
+        <p>CDから起動できる、産総研配布の日本語版KNOPPIXを使いました。KNOPPIX 5.1を焼いたCD-Rは今も残っています。</p>
+      </li>
+      <li>
+        <span class="nen">2008年10月ごろ</span>
+        <h3>Ubuntu 8.10 のころも、まだWindows 98</h3>
+        <p>Ubuntu 8.10が出たころも、メインはまだWindows 98で粘っていました。このときのCD-Rも家から出てきました。</p>
+        <span class="yo">世の中：Ubuntu 8.10 リリース</span>
+      </li>
+      <li>
+        <span class="nen">2009年10月</span>
+        <h3>Windows 7 を発売日に購入</h3>
+        <p>XP・Vistaを飛ばして、Windows 7は発売日に買いました。</p>
+        <span class="yo">世の中：Windows 7 発売</span>
+      </li>
+      <li>
+        <span class="nen">2009年〜</span>
+        <h3>Ubuntu の Live CD を半年ごとに焼いて集める</h3>
+        <p>Windows 7を使いながら、Ubuntuの新しい版が出るたびにLive CDをCD-Rに焼いて集めていました。50枚入りのスピンドルを買ったのに、途中でUbuntuがCDに収まらない大きさになってしまい、CD-Rが余りました。CD-Rはネットラジオの録音やデジカメ写真のバックアップにも使いました。</p>
+      </li>
+      <li>
+        <span class="nen">2010年代</span>
+        <h3>いろいろなディストロを渡り歩く</h3>
+        <p>CentOS（CentOS 7など）、Scientific Linux（6.5など）、Ubuntu 18.10、Linux Mint、Kubuntu、KDE neon…。再インストールのたびに違うディストロを試すのが楽しみでした。KDE neonでは日本語入力でつまずき、更新もできなくなって、Ubuntuに戻りました。</p>
+      </li>
+      <li>
+        <span class="nen">2020年1月</span>
+        <h3>Windows 7 のサポート終了…でも使い続ける</h3>
+        <p>Windows 7はサポートが終わったあとも、しばらく使い続けました。</p>
+        <span class="yo">世の中：Windows 7 サポート終了</span>
+      </li>
+      <li>
+        <span class="nen">今</span>
+        <h3>Ubuntu で「窓シリーズ」を作る</h3>
+        <p>今はUbuntu一本です。2026年11月にGitHubを始め、Claudeに相談しながら、Windowsから来た人がUbuntuで便利に使える「窓シリーズ」を作っています。CPU-Zの画面を眺めるのが好きだったことから、くみ窓が生まれました。YouTubeでは、家から出てきた昔のCD-Rを紹介する「懐かしLinux」シリーズを公開しています。</p>
+      </li>
+      <li class="yotei">
+        <span class="nen">2027年9月</span>
+        <h3>DebConf27 旭川へ（予定）</h3>
+        <p>Debianの開発者の集まり、DebConf27が旭川で開かれます。開発者ではありませんが、本会議に参加して、会場で出会った人に窓シリーズを紹介するのが目標です。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  © 2026 飯田顕治 ・ <a href="https://github.com/kenjiiida-commits">GitHub</a> ・ <a href="https://www.youtube.com/@いいだけんじ">YouTube</a> ・ <a href="https://note.com/kenjiiida">note</a>
+</footer>
+
+</body>
+</html>
